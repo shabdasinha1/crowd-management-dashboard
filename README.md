@@ -2,6 +2,8 @@
 
 React, TypeScript and Vite dashboard for the Kloudspot frontend assessment.
 
+**Live demo:** https://shabdasinha1.github.io/crowd-management-dashboard/
+
 ## Run
 
 ```bash
